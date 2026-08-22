@@ -1,1 +1,22 @@
-[{"title": "Learn Django", "description": "Start Django project", "completed": false}, {"title": "Read a book", "description": "Need to read a new book", "completed": true}, {"title": "Learn Django", "description": "Begin to learn Django", "completed": true}]
+[
+    {
+        "title": "Learn Django",
+        "description": "Start Django project",
+        "completed": false
+    },
+    {
+        "title": "Read a book",
+        "description": "Need to read a new book",
+        "completed": true
+    },
+    {
+        "title": "File new",
+        "description": "Need to see a new file",
+        "completed": true
+    },
+    {
+        "title": "Print ",
+        "description": "NEed to print grafity",
+        "completed": false
+    }
+]
